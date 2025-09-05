@@ -1,0 +1,64 @@
+# Unreal Engine folders to ignore
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Platform-specific
+*.VC.db
+*.VC.opendb
+*.sdf
+*.suo
+*.user
+*.userprefs
+*.opensdf
+*.log
+*.tlog
+*.pdb
+*.idb
+*.ipch
+*.aps
+*.ncb
+*.obj
+*.o
+*.pyc
+*.DS_Store
+Thumbs.db
+
+# Android/Quest-specific
+.gradle/
+local.properties
+*.apk
+*.aab
+*.keystore
+
+# Optional: ignore plugins if using submodules
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# Optional: ignore config if you want clean commits
+# Config/
+
+# Ignore auto-generated project files
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.csproj
+*.suo
+*.tmp
+*.cache
+*.db
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# Ignore compiled shaders
+*.ushaderprecache
+*.ushaderbytecode
